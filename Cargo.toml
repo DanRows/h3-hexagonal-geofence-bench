@@ -1,0 +1,12 @@
+[package]
+name = "h3-hexagonal-geofence-bench"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Clean-room Rust Hexagonal Architecture (h3o Res-9 + DashMap) geofence conflict guard and synthetic latency benchmark"
+repository = "https://github.com/DanRows/h3-hexagonal-geofence-bench"
+
+[dependencies]
+dashmap = "6"
+h3o = "0.6"
+thiserror = "2"
